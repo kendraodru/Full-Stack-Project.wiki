@@ -148,4 +148,4 @@
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
 
-*a user can only make one review
+* a user can only make one review
