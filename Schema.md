@@ -54,6 +54,17 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
+## product-categories
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| product_id  | integer   | not null              |
+| category_id | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* joins table
+
 ## Ingredients
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -73,7 +84,7 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-# Cart-items
+## cart-items
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -84,6 +95,7 @@
 | updated_at  | datetime  | not null                       |
 
 * uniqueness constraining on [cart_id, product_id]
+*joins table
 
 ## Orders 
 | column name     | data type | details                        |
