@@ -35,7 +35,7 @@
 
 * product_id references the products
 
-##Instructions
+## Instructions
 | column     | data type | details                   |
 |------------|-----------|---------------------------|
 | id         | integer   | not null, primary key     |
@@ -46,7 +46,7 @@
 
 *steps will be in array of text. Steps will be in the order to the array's index
 
-##Categories
+## Categories
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -54,7 +54,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-##Ingredients
+## Ingredients
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -124,7 +124,7 @@
 
 * a user can have many payment methods
 
-##Reviews
+## Reviews
 | column name | data type | details                       |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
