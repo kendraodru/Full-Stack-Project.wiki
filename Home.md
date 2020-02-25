@@ -1,8 +1,8 @@
 Welcome to the YouthToThePeople wiki!
 
-* [YouthToThePeople Live]()
+Live link: [YouthToThePeople Live]()
 
-* [MVP]()
+* [MVP](https://github.com/kendraodru/YouthToThePeople/wiki/MVP-List)
 * [Schema]()
 * [Sample State]()
 * [Frontend routes and components]()
