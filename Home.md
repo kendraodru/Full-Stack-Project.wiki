@@ -1,9 +1,9 @@
 Welcome to the YouthToThePeople wiki!
 
-[YouthToThePeople Live] ()
+* [YouthToThePeople Live]()
 
-[MVP] ()
-[Schema] ()
-[Sample State] ()
-[Frontend routes and components] ()
-[Backend routes] ()
+* [MVP]()
+* [Schema]()
+* [Sample State]()
+* [Frontend routes and components]()
+* [Backend routes]()
