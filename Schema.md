@@ -16,8 +16,8 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, indexed, unique |
-| category_id | integer   | no null, unique           |
 | price       | integer   | not null                  |
+| size        | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
@@ -69,12 +69,19 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| product_id  | integer   | not null, unique      |
 | body        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-*ingredients list will belong to a product
+## product-ingredients
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| product_id  | integer   | not null,foreign_key  |
+|ingredient_id| integer   | not null,foreign_key  |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
 
 ## Carts
 | column name | data type | details                                |
@@ -101,6 +108,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
+| cart_id         | integer   | not null, unique, foreign_key  |
 | user_id         | integer   | not null, indexed, foreign_key |
 | total           | float     | not null                       |
 | tracking_number | string    | not null, indexed, unique      |
@@ -112,14 +120,6 @@
 * a user can have multiple orders
 * payments can have multiple orders
 
-## order-product
-| column name | data type | details                                |
-|-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key                  |
-| order_id    | integer   | not null, indexed, unique, foreign_key |
-| product_id  | integer   | not null, indexed, unique, foreign_key |
-| created_at  | datetime  | not null                               |
-| updated_at  | datetime  | not null                               |
 
 *joins table
 
