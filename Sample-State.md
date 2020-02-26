@@ -184,9 +184,9 @@
 
     }
         errors: {
-            login: ["Incorrect username/password combination"],
-            cart: ["This item is no longer in stock"],
+            login: ["Incorrect username or password"],
+            cart: ["This item is currently out of stock"],
         },
-        session: { currentUserId: 25 }
+        session: { currentUserId: 2 }
 }
 ```
