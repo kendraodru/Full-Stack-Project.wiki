@@ -34,13 +34,13 @@
         description:{
             5:{
                 id: 5,
-                product_id: 3,
+                productId: 3,
                 title: "Green Time",
                 body: "antioxidant rich cleanser"
             },
             6:{
                 id: 4,
-                product_id: 4,
+                productId: 4,
                 title: "healthy bacteria Time",
                 body: "probiotic rich toner"
             }
@@ -48,14 +48,14 @@
         instructions:{
             7:{
                 id: 7,
-                product_id: 3,
+                productId: 3,
                 steps: ["Use twice daily in the morning and evening to prevent buildup in pores",
                 "Wet face first.Put 1 - 2 pumps on wet hands, rub together into a light lather and massage into face and neck for 30 seconds to activate the cold - pressed antioxidants.Rinse thoroughly.",
                 "Follow with a moisturizer - seal in the skin - boosting effects of our cold - pressed antioxidants with a dose of Air - Whip Moisture Cream or Adaptogen Deep Moisture Cream."]
            },
             8:{
                 id: 8,
-                product_id: 4,
+                productId: 4,
                 steps: ["At night after cleansing, saturate a (reusable) cotton pad and sweep over clean, dry face and neck. Do not rinse off. Use 3-5x per week, gradually working up to nightly use."]
            }
         },
@@ -72,13 +72,13 @@
         productCategories:{
             11:{
                 id:11,
-                product_id: 3,
-                category_id:9
+                productId: 3,
+                categoryId:9
             },
             12:{
                 id:12,
-                product_id: 4,
-                category_id:10
+                productId: 4,
+                categoryId:10
             }
         },
         ingredients:{
@@ -94,50 +94,50 @@
         productIngredients:{
             15:{
                 id:15,
-                product_id: 3,
-                ingredient_id: 13
+                productId: 3,
+                ingredientId: 13
             },
             16:{
                 id:16,
-                product_id: 4,
-                ingredient_id: 14
+                productId: 4,
+                ingredientId: 14
             },
         },
         carts:{
             17:{
                 id:17,
-                user_id: 1
+                userId: 1
             },
             18:{
                 id: 18,
-                user_id: 2
+                userId: 2
             }
         },
         cartItems:{
             19:{
                 id:19,
-                cart_id: 17,
-                product_id: 3,
+                cartId: 17,
+                productId: 3,
                 quantity: 1
             }
             20:{
                 id:19,
-                cart_id: 18,
-                product_id: 4,
+                cartId: 18,
+                productId: 4,
                 quantity: 2
             }
         },
         payments:{
             21:{
                 id:21,
-                user_id:1,
+                userId:1,
                 type: "debit",
                 cardNumber:"752932845785478",
                 expirationDate: "02-19-2021"
             },
             22:{
                 id:22,
-                user_id:2,
+                userId:2,
                 type: "credit",
                 cardNumber:"689837473",
                 expirationDate: "05-19-2021"
@@ -161,11 +161,32 @@
                 rating:4
             }
         },
+        orders: {
+            25:{
+                id:25,
+                cartId:17,
+                userId:1,
+                paymentId: 21,
+                total: 30.59,
+                trackingNumber: "546547340",
+                status: "pending"
+            }
+            26:{
+                id:26,
+                cartId:18,
+                userId: 2,
+                paymentId: 22,
+                total: 50.39,
+                trackingNumber: "58nfd5309",
+                status: "complete"
+            }
+        }
+
+    }
         errors: {
             login: ["Incorrect username/password combination"],
             cart: ["This item is no longer in stock"],
         },
         session: { currentUserId: 25 }
-    }
 }
 ```
