@@ -10,24 +10,18 @@ Youth To The People is an E-commerce website that allows users to buy Youth to t
 
 ## 3. Products (3 days)
 * Products are shown in their category page
+
+## 4. Products Index (2 days)
 * Products have a show page
 
-## 4. Carts (2 days)
+## 5. Carts (2 days)
 * Users can have a cart
 * Users can add/remove items from the cart
 * Users can checkout with the cart
 
-## 5. Orders (1 day)
-* Users can make orders when checking out with their cart
-* Users will receive an email with their order information
-
-## 6. Payments (2 days)
-* Users can add/edit/delete payment information
-* Users can use their selected payment type to make a transaction
-
-## 7. Reviews (2 days)
+## 6. Reviews (2 days)
 * Users can make/remove/edit comments
 * Reviews can be viewed on a product page
 
-## 8. Production README (0.5 days)
+## 7. Production README (0.5 days)
 * Create production README for app on Github
