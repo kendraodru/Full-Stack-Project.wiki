@@ -1,4 +1,4 @@
-## Users
+`## users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -11,79 +11,21 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## Products
+` ## products `
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, indexed, unique |
+| description | string    | not null                  |
+| instructions| string    | not null                  |
 | price       | integer   | not null                  |
 | size        | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-* a product can have many categories
-
-## Description
-| column name | data type | details                                |
-|-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key                  |
-| product_id  | integer   | not null, indexed, unique, foreign key |
-| title       | string    |                                        |
-| body        | string    | not null                               |
-| created_at  | datetime  | not null                               |
-| updated_at  | datetime  | not null                               |
-
-* product_id references the products
-
-## Instructions
-| column     | data type | details                   |
-|------------|-----------|---------------------------|
-| id         | integer   | not null, primary key     |
-| product_id | integer   | not null, indexed, unique |
-| steps      | array     | not null                  |
-| created_at | datetime  | not null                  |
-| updated_at | datetime  | not null                  |
-
-*steps will be in array of text. Steps will be in the order to the array's index
-
-## Categories
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| name        | string    | not null, indexed, unique |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-
-## product-categories
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| product_id  | integer   | not null              |
-| category_id | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-* joins table
-
-## Ingredients
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| body        | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-## product-ingredients
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| product_id  | integer   | not null,foreign_key  |
-|ingredient_id| integer   | not null,foreign_key  |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
 
 
-## Carts
+`## Carts`
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
@@ -91,7 +33,7 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-## cart-items
+`## cart-items`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -104,39 +46,7 @@
 * uniqueness constraining on [cart_id, product_id]
 *joins table
 
-## Orders 
-| column name     | data type | details                        |
-|-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary key          |
-| cart_id         | integer   | not null, unique, foreign_key  |
-| user_id         | integer   | not null, indexed, foreign_key |
-| total           | float     | not null                       |
-| tracking_number | string    | not null, indexed, unique      |
-| status          | string    | not null                       |
-| payment_id      | integer   | not null, foreign_key          |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
-
-* a user can have multiple orders
-* payments can have multiple orders
-
-
-*joins table
-
-## Payments
-| column name     | data type | details                        |
-|-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary key          |
-| user_id         | integer   | not null, indexed, foreign_key |
-| type            | string    | not null                       |
-| card_number     | integer   | not null, unique, indexed      |
-| expiration_date | datetime  | not null                       |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
-
-* a user can have many payment methods
-
-## Reviews
+`## reviews`
 | column name | data type | details                       |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
