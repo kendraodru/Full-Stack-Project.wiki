@@ -4,7 +4,7 @@ Youth To The People is an E-commerce website that allows users to buy Youth to t
 2. New account creation, login, and guest/demo login (1 day)
 * Users can sign up, sign in, log out
 * Users can view and update their information
-* Users can use a demo login to make a purchase
+* Users can use a demo login 
 * Users can't use certain features without logging in (viewing order history)
 
 ## 3. Products (3 days)
