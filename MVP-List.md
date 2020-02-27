@@ -18,7 +18,7 @@ Youth To The People is an E-commerce website that allows users to buy Youth to t
 
 ## 5. Orders (1 day)
 * Users can make orders when checking out with their cart
-* Users can look at the orders they have made
+* Users will receive an email with their order information
 
 ## 6. Payments (2 days)
 * Users can add/edit/delete payment information
