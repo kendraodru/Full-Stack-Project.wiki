@@ -2,7 +2,7 @@ Youth To The People is an E-commerce website that allows users to buy Youth to t
 
 ## 1. Hosting on Heroku
 
-## 2. New account creation, login, and guest/demo login (1 day)
+## 2. New account creation, login, and guest/demo login (2 day)
 * Users can sign up, sign in, log out
 * Users can view and update their information
 * Users can use a demo login 
