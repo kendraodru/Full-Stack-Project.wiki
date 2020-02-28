@@ -13,7 +13,7 @@
 
 ### `products`
 * `GET /api/products` - returns all products with basic info
-* `GET /api/products/:id` - return a single product, with all of it's associated data attached
+* `GET /api/products/:productName` - return a single product, with all of it's associated data attached
 
 ### `cart`
 
