@@ -1,5 +1,5 @@
 `## users`
-| column name     | data type | details                   |
+|   column name   | data type |  details                 |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | first_name      | string    | not null                  |
@@ -32,6 +32,7 @@
 | user_id     | integer   | not null, unique, indexed, foreign_key |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
+* a cart belongs to a user through `user_id`
 
 `## cart-items`
 | column name | data type | details                        |
@@ -44,7 +45,7 @@
 | updated_at  | datetime  | not null                       |
 
 * uniqueness constraining on [cart_id, product_id]
-*joins table
+* joins table
 
 `## reviews`
 | column name | data type | details                       |
@@ -58,4 +59,4 @@
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
 
-* a user can only make one review
+* a review belongs to a user and product through `product_id` and `user_id`
