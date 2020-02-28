@@ -4,15 +4,15 @@
         users:{
             1:{
                 id:1,
-                first_name: "Kim",
-                last_name: "Chang",
+                firstName: "Kim",
+                lastName: "Chang",
                 email: "kim_c@gmail.com",
                 address: "405 street, random city, cool state, zip"
             },
             2:{
                 id:2,
-                first_name: "Steven",
-                last_name: "Leong",
+                firstName: "Steven",
+                lastName: "Leong",
                 email: "sleong@gmail.com",
                 address: "345 street, interesting city, random state, zip"
             }
