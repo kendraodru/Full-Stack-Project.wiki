@@ -5,7 +5,6 @@
 | first_name      | string    | not null                  |
 | last_name       | string    | no null                   |
 | email           | string    | not null, unique, indexed |
-| address         | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
