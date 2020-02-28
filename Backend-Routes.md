@@ -16,4 +16,6 @@
 * `GET /api/products/:productName` - return a single product, with all of it's associated data attached
 
 ### `cart`
+* `GET /api/cart/:cart_id` -returns the cart
+* `POST /api/cart/:cart_id` -creates a new cart
 
