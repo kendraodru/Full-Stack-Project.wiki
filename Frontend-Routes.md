@@ -12,15 +12,15 @@ Our components are organized as follows:
 * `/`
   * `Splash`
 * `/login`
-  * `LoginForm`
+  * `loginFormContainer`
 * `/signup`
-  * `SignupForm`
+  * `SignupFormContainer`
 
 * `/products`
-    * `ProductIndex`
+    * `ProductIndexContainer`
         * `ProductIndexItem`
 * `/products/:productName`
-    * `ProductShow`
+    * `ProductShowContainer`
 * `/cart/:id`
     * `cartShow`
       * `cartItemIndex`
