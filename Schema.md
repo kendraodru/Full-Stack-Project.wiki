@@ -39,11 +39,12 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | cart_id     | integer   | not null, indexed, foreign_key |
-| product_id  | integer   | not null, indexed, foreign_key |
+| product_id  | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* uniqueness constraining on [cart_id, product_id]
+* a cart has many cart items
+* a cart has many products through cart items
 * joins table
 
 ## `reviews`
