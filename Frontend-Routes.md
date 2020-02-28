@@ -22,6 +22,6 @@ Our components are organized as follows:
 * `/products/:productName`
     * `ProductShow`
 * `/cart/:id`
-    * `cartIndex`
+    * `cartShow`
       * `cartItemIndex`
         * `cartProductIndexItem`
