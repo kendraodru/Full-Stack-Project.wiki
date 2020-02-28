@@ -4,7 +4,6 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - shows the user account details
 * `POST /api/users` - sign up: creates a new user account
 
 ### `session`
@@ -18,4 +17,8 @@
 ### `cart`
 * `GET /api/cart/:cart_id` -returns the cart
 * `POST /api/cart/:cart_id` -creates a new cart
+
+## `cartitems`
+* `POST /api/cart_items - adds items to the cart`
+* `DELETE /api/cart_items - deletes items front the cart`
 
