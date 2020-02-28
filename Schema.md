@@ -1,4 +1,4 @@
-`## users`
+## `users`
 |   column name   | data type |  details                 |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -11,7 +11,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-` ## products `
+ ## `products `
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -25,7 +25,7 @@
 
 
 
-`## Carts`
+## `Carts`
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
@@ -34,7 +34,7 @@
 | updated_at  | datetime  | not null                               |
 * a cart belongs to a user through `user_id`
 
-`## cart-items`
+## `cart-items`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -47,7 +47,7 @@
 * uniqueness constraining on [cart_id, product_id]
 * joins table
 
-`## reviews`
+## `reviews`
 | column name | data type | details                       |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
