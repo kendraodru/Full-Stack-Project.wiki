@@ -1,5 +1,5 @@
 ## `users`
-|   column name   | data type |  details                 |
+|   `column name` |`data type`|  `details`                |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | first_name      | string    | not null                  |
@@ -11,7 +11,7 @@
 | updated_at      | datetime  | not null                  |
 
  ## `products `
-| column name | data type | details                   |
+|`column name`|`data type`|`details`                  |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, indexed, unique |
@@ -58,4 +58,4 @@
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
 
-* a review belongs to a user and product through `product_id` and `user_id`
+* a `review` belongs to a user and product through `product_id` and `user_id`
