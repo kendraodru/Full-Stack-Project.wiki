@@ -25,16 +25,16 @@
 
 
 ## `Carts`
-| column name | data type | details                                |
+|`column name`|`data type`|`details`                               |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
 | user_id     | integer   | not null, unique, indexed, foreign_key |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
-* a cart belongs to a user through `user_id`
+* a `cart` belongs to a `user` through `user_id`
 
 ## `cart-items`
-| column name | data type | details                        |
+|`column name`|`data type`|`details`                       |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | cart_id     | integer   | not null, indexed, foreign_key |
@@ -42,12 +42,12 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* a cart has many cart items
-* a cart has many products through cart items
+* a `cart` has many `cart_items`
+* a `cart` has many products through cart items
 * joins table
 
 ## `reviews`
-| column name | data type | details                       |
+|`column name`|`data type`|`details`                     |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
 | user_id     | integer   | not null, unique, foreign_key |
@@ -58,4 +58,5 @@
 | created_at  | datetime  | not null                      |
 | updated_at  | datetime  | not null                      |
 
-* a `review` belongs to a user and product through `product_id` and `user_id`
+* a `review` belongs to a `user` through `user_id`
+* a `review` belongs to a `product` through `product_id` 
