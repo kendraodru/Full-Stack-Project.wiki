@@ -80,9 +80,9 @@
 
     }
         errors: {
-            login: ["Incorrect username or password"],
+            session: ["Incorrect username or password"],
             cart: ["This item is currently out of stock"],
         },
-        session: { currentUserId: 2 }
+        session: { id: 2 }
 }
 ```
