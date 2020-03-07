@@ -12,7 +12,8 @@
 
 ### `products`
 * `GET /api/products` - returns all products with basic info
-* `GET /api/products/:productName` - return a single product, with all of it's associated data attached
+* `GET /api/products/:id` - return a single product, with all of it's associated data attached
+* `GET /api/carts/cart_id/products` - returns all the products within a cart
 
 ### `cart`
 * `GET /api/cart/:cart_id` -returns the cart
